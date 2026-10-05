@@ -39,7 +39,7 @@ It is the modernised successor to Osclass, which I kept alive for years under [M
 ## 🖥️ Omarchy plugins
 
 Three plugins for the [Omarchy](https://omarchy.org) bar, all listed on the
-[plugin marketplace](https://omarchyplugins.com). They follow your theme, use only
+[plugin marketplace](https://plugins.omarchy.org). They follow your theme, use only
 what a stock install already has, and cost close to nothing while idle.
 
 | Plugin | What it does | Install |
