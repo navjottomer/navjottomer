@@ -20,6 +20,7 @@
 - **Cloud & DevOps** — AWS (S3, CloudFront, SES, CloudFormation), Docker, Ansible, GitHub Actions, Cloudflare Workers & Pages.
 - **Media & real-time** — HLS video transcoding pipelines, WebRTC video meetings, Socket.IO.
 - **Data & AI** — dataset pipelines, semantic search, OpenAI integrations, Python automation.
+- **Linux desktop** — plugins for the [Omarchy](https://omarchy.org) shell (Hyprland + Quickshell/QML), listed on the official plugin marketplace.
 
 ## 🛒 ShopClass — my open-source work
 
@@ -34,6 +35,18 @@ It is the modernised successor to Osclass, which I kept alive for years under [M
 | [location-data](https://github.com/mindstellar/location-data) | CC0 worldwide dataset — countries, regions and 1.6M+ settlements, built from Wikidata |
 
 🌐 **Live:** [mindstellar.com](https://mindstellar.com) · [demo.mindstellar.com](https://demo.mindstellar.com) · [placedb.org](https://placedb.org) — a free location API, no key needed
+
+## 🖥️ Omarchy plugins
+
+Three plugins for the [Omarchy](https://omarchy.org) bar, all listed on the
+[plugin marketplace](https://omarchyplugins.com). They follow your theme, use only
+what a stock install already has, and cost close to nothing while idle.
+
+| Plugin | What it does | Install |
+|---|---|---|
+| [**omarchy-sysmon**](https://github.com/navjottomer/omarchy-sysmon) | CPU, memory, GPU, disk and network in the bar. Warning colours, 2-minute history graphs, top processes, three bar layouts and a settings screen. | `omarchy plugin add https://github.com/navjottomer/omarchy-sysmon.git --enable` |
+| [**omarchy-printer**](https://github.com/navjottomer/omarchy-printer) | Printer status, real toner colours, print queue and a **Scan** tab (AirScan / eSCL). Only CUPS and Avahi, no drivers or vendor tools. | `omarchy plugin add https://github.com/navjottomer/omarchy-printer.git --enable` |
+| [**omarchy-proton-authenticator**](https://github.com/navjottomer/omarchy-proton-authenticator) | Proton Authenticator 2FA codes in the bar: search, one-key copy, pinned and recent first. | `omarchy plugin add https://github.com/navjottomer/omarchy-proton-authenticator.git --enable` |
 
 ## 💼 Client work
 
@@ -50,6 +63,7 @@ so it doesn't show up here.
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![QML](https://img.shields.io/badge/QML-41CD52?style=flat-square&logo=qt&logoColor=white)
 
 **Front end**<br>
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
@@ -75,11 +89,9 @@ so it doesn't show up here.
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-## 🧪 Side projects
+## 🏡 Home automation
 
-- [ha-syncx](https://github.com/navjottomer/ha-syncx) — Home Assistant integration for Luminous ConnectX solar plants
-- [netmonitor](https://github.com/navjottomer/netmonitor) — network performance monitor for Chrome
-- [ejs.zed](https://github.com/navjottomer/ejs.zed) — EJS language support for the Zed editor
+- [ha-syncx](https://github.com/navjottomer/ha-syncx) — Home Assistant integration for Luminous ConnectX solar plants, with voltage-based battery charge estimation
 
 ---
 
