@@ -32,7 +32,17 @@ It is the modernised successor to Osclass, which I kept alive for years under [M
 | [shopclass](https://github.com/mindstellar/shopclass) | The core CMS — PHP 8.5, Docker-ready |
 | [theme-storefront](https://github.com/mindstellar/theme-storefront) | Default theme — vanilla JS, light/dark, WCAG-AA palettes |
 | [shopclass-plugins](https://github.com/mindstellar/shopclass-plugins) · [shopclass-themes](https://github.com/mindstellar/shopclass-themes) | Registries that power one-click install and updates in the admin |
-| [location-data](https://github.com/mindstellar/location-data) | CC0 worldwide dataset — countries, regions and 1.6M+ settlements, built from Wikidata |
+| [location-data](https://github.com/mindstellar/location-data) | CC0 worldwide dataset — countries, administrative divisions and 1.6M+ settlements, built from Wikidata, with the pipeline that builds it. It feeds ShopClass's location data and [placedb.org](https://placedb.org) |
+
+**Plugins I wrote for ShopClass**
+
+| Plugin | What it does |
+|---|---|
+| [shopclass-plugin-stripe](https://github.com/mindstellar/shopclass-plugin-stripe) | Stripe Checkout payments, signed webhooks and refunds |
+| [shopclass-plugin-cloudflare](https://github.com/mindstellar/shopclass-plugin-cloudflare) | Clears Cloudflare's cache when a listing changes, installs cache rules, shows analytics |
+| [shopclass-plugin-nginx-cache](https://github.com/mindstellar/shopclass-plugin-nginx-cache) | nginx page cache that clears the moment a listing changes |
+| [shopclass-plugin-listing-import](https://github.com/mindstellar/shopclass-plugin-listing-import) | Import listings through a keyed REST API or scheduled JSON, CSV and RSS feeds |
+| [shopclass-plugin-digital-goods](https://github.com/mindstellar/shopclass-plugin-digital-goods) | Sellers attach private downloadable files, served through a gated link |
 
 🌐 **Live:** [mindstellar.com](https://mindstellar.com) · [demo.mindstellar.com](https://demo.mindstellar.com) · [placedb.org](https://placedb.org) — a free location API, no key needed
 
