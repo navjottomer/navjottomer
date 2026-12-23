@@ -16,7 +16,7 @@
 ## ⚡ What I do
 
 - **Full-stack SaaS** — React 19 + Node/Express or Next.js front to back, with auth, real-time updates and PDF generation.
-- **PHP** — building in PHP since 2013; I maintain an open-source classifieds CMS.
+- **PHP** — building in PHP since 2008; I maintain an open-source classifieds CMS.
 - **Cloud & DevOps** — AWS (S3, CloudFront, SES, CloudFormation), Docker, Ansible, GitHub Actions, Cloudflare Workers & Pages.
 - **Media & real-time** — HLS video transcoding pipelines, WebRTC video meetings, Socket.IO.
 - **Data & AI** — dataset pipelines, semantic search, OpenAI integrations, Python automation.
